@@ -1,0 +1,33 @@
+{
+ "round": "2026-11-30",
+ "scored_on": "2026-12-18",
+ "targets": {
+  "quakes_m45": {
+   "truth": 138.0,
+   "wis": 7.483,
+   "reference_wis": 45.0,
+   "skill": 0.166,
+   "in50": true,
+   "in80": true,
+   "in95": true
+  },
+  "nyc_tmax": {
+   "truth": 18.3,
+   "wis": 2.329,
+   "reference_wis": 4.3,
+   "skill": 0.542,
+   "in50": false,
+   "in80": false,
+   "in95": true
+  },
+  "sea_tmax": {
+   "truth": 12.2,
+   "wis": 0.926,
+   "reference_wis": 2.1,
+   "skill": 0.441,
+   "in50": true,
+   "in80": true,
+   "in95": true
+  }
+ }
+}
